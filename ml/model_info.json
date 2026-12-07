@@ -1,0 +1,113 @@
+{
+  "wybrane_parametry": {
+    "max_depth": 5,
+    "min_samples_leaf": 5
+  },
+  "metryka_wyboru": "f1_macro",
+  "f1_macro_cv": {
+    "srednia": 0.9473,
+    "odchylenie": 0.1053
+  },
+  "f1_macro_trening": 1.0,
+  "f1_macro_oof": 0.9606,
+  "balanced_accuracy_oof": 0.9609,
+  "liczba_lisci": 11,
+  "faktyczna_glebokosc": 5,
+  "liczba_ustawien": 21,
+  "liczba_remisow": 8,
+  "klasy": [
+    "BACKEND",
+    "DATA SCIENCE",
+    "DEVOPS/SIECI",
+    "FRONTEND",
+    "GRAFIKA/UX"
+  ],
+  "raport_klas": {
+    "BACKEND": {
+      "precision": 0.8366,
+      "recall": 1.0,
+      "f1-score": 0.911,
+      "support": 128.0
+    },
+    "DATA SCIENCE": {
+      "precision": 1.0,
+      "recall": 0.8047,
+      "f1-score": 0.8918,
+      "support": 128.0
+    },
+    "DEVOPS/SIECI": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    },
+    "FRONTEND": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    },
+    "GRAFIKA/UX": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    }
+  },
+  "macierz_pomylek": {
+    "etykiety": [
+      "BACKEND",
+      "DATA SCIENCE",
+      "DEVOPS/SIECI",
+      "FRONTEND",
+      "GRAFIKA/UX"
+    ],
+    "wiersze_prawda_kolumny_predykcja": [
+      [
+        128,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        25,
+        103,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        128
+      ]
+    ]
+  },
+  "roc": {
+    "klasa": "DATA SCIENCE",
+    "strategia": "one-vs-rest",
+    "support": 128,
+    "auc": 0.9023,
+    "zbior": "CV out-of-fold (trening)"
+  },
+  "foldy": 5,
+  "ziarno": 42,
+  "test": "zamknięty do Z6"
+}

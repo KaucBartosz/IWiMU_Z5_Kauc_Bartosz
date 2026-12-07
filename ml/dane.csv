@@ -1,0 +1,801 @@
+sample_id,preferowany_obszar,ocena_matematyki,tryb_pracy,znajomosc_programowania,decyzja,label_source
+1,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+2,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+3,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+4,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+5,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+6,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+7,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+8,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+9,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+10,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+11,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+12,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+13,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+14,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+15,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+16,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+17,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+18,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+19,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+20,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+21,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+22,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+23,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+24,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+25,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+26,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+27,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+28,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+29,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+30,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+31,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+32,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+33,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+34,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+35,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+36,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+37,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+38,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+39,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+40,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+41,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+42,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+43,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+44,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+45,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+46,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+47,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+48,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+49,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+50,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+51,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+52,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+53,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+54,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+55,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+56,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+57,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+58,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+59,programowanie,3,zespolowy,zaawansowana,BACKEND,rule_engine
+60,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+61,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+62,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+63,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+64,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+65,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+66,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+67,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+68,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+69,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+70,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+71,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+72,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+73,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+74,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+75,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+76,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+77,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+78,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+79,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+80,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+81,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+82,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+83,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+84,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+85,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+86,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+87,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+88,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+89,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+90,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+91,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+92,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+93,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+94,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+95,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+96,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+97,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+98,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+99,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+100,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+101,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+102,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+103,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+104,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+105,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+106,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+107,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+108,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+109,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+110,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+111,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+112,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+113,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+114,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+115,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+116,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+117,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+118,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+119,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+120,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+121,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+122,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+123,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+124,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+125,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+126,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+127,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+128,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+129,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+130,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+131,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+132,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+133,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+134,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+135,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+136,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+137,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+138,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+139,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+140,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+141,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+142,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+143,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+144,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+145,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+146,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+147,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+148,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+149,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+150,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+151,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+152,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+153,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+154,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+155,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+156,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+157,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+158,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+159,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+160,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+161,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+162,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+163,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+164,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+165,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+166,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+167,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+168,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+169,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+170,analiza danych,2,zespolowy,zaawansowana,BACKEND,rule_engine
+171,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+172,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+173,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+174,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+175,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+176,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+177,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+178,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+179,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+180,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+181,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+182,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+183,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+184,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+185,analiza danych,2,zespolowy,zaawansowana,BACKEND,rule_engine
+186,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+187,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+188,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+189,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+190,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+191,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+192,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+193,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+194,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+195,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+196,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+197,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+198,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+199,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+200,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+201,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+202,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+203,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+204,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+205,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+206,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+207,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+208,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+209,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+210,programowanie,3,zespolowy,zaawansowana,BACKEND,rule_engine
+211,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+212,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+213,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+214,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+215,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+216,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+217,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+218,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+219,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+220,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+221,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+222,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+223,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+224,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+225,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+226,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+227,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+228,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+229,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+230,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+231,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+232,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+233,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+234,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+235,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+236,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+237,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+238,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+239,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+240,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+241,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+242,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+243,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+244,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+245,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+246,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+247,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+248,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+249,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+250,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+251,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+252,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+253,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+254,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+255,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+256,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+257,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+258,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+259,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+260,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+261,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+262,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+263,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+264,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+265,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+266,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+267,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+268,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+269,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+270,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+271,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+272,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+273,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+274,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+275,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+276,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+277,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+278,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+279,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+280,analiza danych,2,zespolowy,zaawansowana,BACKEND,rule_engine
+281,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+282,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+283,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+284,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+285,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+286,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+287,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+288,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+289,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+290,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+291,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+292,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+293,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+294,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+295,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+296,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+297,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+298,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+299,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+300,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+301,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+302,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+303,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+304,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+305,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+306,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+307,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+308,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+309,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+310,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+311,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+312,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+313,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+314,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+315,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+316,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+317,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+318,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+319,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+320,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+321,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+322,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+323,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+324,programowanie,3,zespolowy,zaawansowana,BACKEND,rule_engine
+325,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+326,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+327,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+328,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+329,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+330,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+331,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+332,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+333,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+334,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+335,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+336,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+337,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+338,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+339,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+340,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+341,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+342,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+343,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+344,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+345,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+346,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+347,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+348,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+349,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+350,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+351,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+352,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+353,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+354,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+355,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+356,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+357,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+358,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+359,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+360,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+361,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+362,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+363,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+364,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+365,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+366,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+367,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+368,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+369,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+370,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+371,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+372,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+373,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+374,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+375,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+376,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+377,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+378,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+379,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+380,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+381,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+382,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+383,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+384,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+385,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+386,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+387,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+388,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+389,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+390,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+391,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+392,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+393,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+394,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+395,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+396,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+397,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+398,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+399,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+400,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+401,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+402,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+403,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+404,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+405,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+406,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+407,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+408,analiza danych,3,indywidualny,zaawansowana,BACKEND,rule_engine
+409,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+410,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+411,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+412,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+413,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+414,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+415,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+416,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+417,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+418,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+419,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+420,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+421,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+422,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+423,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+424,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+425,analiza danych,3,indywidualny,zaawansowana,BACKEND,rule_engine
+426,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+427,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+428,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+429,analiza danych,2,zespolowy,zaawansowana,BACKEND,rule_engine
+430,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+431,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+432,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+433,analiza danych,3,indywidualny,zaawansowana,BACKEND,rule_engine
+434,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+435,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+436,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+437,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+438,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+439,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+440,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+441,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+442,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+443,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+444,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+445,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+446,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+447,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+448,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+449,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+450,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+451,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+452,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+453,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+454,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+455,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+456,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+457,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+458,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+459,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+460,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+461,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+462,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+463,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+464,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+465,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+466,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+467,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+468,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+469,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+470,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+471,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+472,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+473,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+474,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+475,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+476,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+477,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+478,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+479,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+480,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+481,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+482,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+483,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+484,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+485,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+486,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+487,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+488,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+489,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+490,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+491,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+492,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+493,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+494,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+495,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+496,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+497,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+498,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+499,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+500,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+501,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+502,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+503,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+504,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+505,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+506,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+507,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+508,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+509,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+510,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+511,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+512,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+513,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+514,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+515,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+516,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+517,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+518,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+519,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+520,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+521,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+522,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+523,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+524,analiza danych,2,zespolowy,podstawowa,FRONTEND,rule_engine
+525,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+526,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+527,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+528,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+529,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+530,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+531,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+532,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+533,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+534,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+535,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+536,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+537,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+538,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+539,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+540,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+541,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+542,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+543,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+544,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+545,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+546,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+547,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+548,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+549,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+550,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+551,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+552,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+553,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+554,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+555,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+556,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+557,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+558,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+559,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+560,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+561,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+562,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+563,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+564,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+565,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+566,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+567,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+568,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+569,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+570,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+571,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+572,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+573,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+574,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+575,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+576,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+577,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+578,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+579,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+580,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+581,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+582,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+583,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+584,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+585,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+586,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+587,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+588,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+589,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+590,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+591,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+592,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+593,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+594,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+595,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+596,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+597,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+598,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+599,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+600,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+601,sieci,4,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+602,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+603,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+604,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+605,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+606,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+607,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+608,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+609,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+610,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+611,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+612,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+613,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+614,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+615,sieci,2,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+616,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+617,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+618,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+619,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+620,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+621,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+622,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+623,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+624,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+625,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+626,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+627,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+628,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+629,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+630,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+631,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+632,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+633,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+634,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+635,grafika,5,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+636,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+637,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+638,analiza danych,3,indywidualny,zaawansowana,BACKEND,rule_engine
+639,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+640,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+641,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+642,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+643,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+644,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+645,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+646,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+647,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+648,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+649,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+650,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+651,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+652,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+653,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+654,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+655,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+656,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+657,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+658,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+659,programowanie,4,zespolowy,zaawansowana,BACKEND,rule_engine
+660,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+661,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+662,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+663,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+664,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+665,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+666,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+667,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+668,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+669,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+670,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+671,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+672,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+673,analiza danych,5,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+674,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+675,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+676,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+677,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+678,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+679,sieci,2,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+680,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+681,grafika,3,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+682,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+683,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+684,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+685,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+686,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+687,programowanie,3,zespolowy,podstawowa,FRONTEND,rule_engine
+688,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+689,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+690,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+691,sieci,3,indywidualny,zaawansowana,BACKEND,rule_engine
+692,analiza danych,2,indywidualny,zaawansowana,BACKEND,rule_engine
+693,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+694,sieci,4,indywidualny,zaawansowana,BACKEND,rule_engine
+695,grafika,4,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+696,analiza danych,2,indywidualny,podstawowa,FRONTEND,rule_engine
+697,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+698,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+699,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+700,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+701,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+702,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+703,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+704,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+705,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+706,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+707,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+708,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+709,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+710,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+711,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+712,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+713,analiza danych,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+714,sieci,4,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+715,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+716,analiza danych,3,zespolowy,zaawansowana,BACKEND,rule_engine
+717,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+718,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+719,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+720,programowanie,4,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+721,programowanie,5,zespolowy,podstawowa,BACKEND,rule_engine
+722,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+723,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+724,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+725,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+726,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+727,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+728,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+729,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+730,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+731,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+732,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+733,analiza danych,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+734,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+735,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+736,analiza danych,3,indywidualny,podstawowa,FRONTEND,rule_engine
+737,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+738,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+739,grafika,2,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+740,analiza danych,4,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+741,programowanie,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+742,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+743,grafika,3,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+744,programowanie,3,zespolowy,zaawansowana,BACKEND,rule_engine
+745,sieci,3,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+746,sieci,5,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+747,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+748,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+749,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+750,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+751,programowanie,2,zespolowy,podstawowa,FRONTEND,rule_engine
+752,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+753,grafika,3,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+754,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+755,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+756,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+757,grafika,5,indywidualny,podstawowa,GRAFIKA/UX,rule_engine
+758,analiza danych,3,zespolowy,podstawowa,FRONTEND,rule_engine
+759,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+760,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+761,programowanie,5,zespolowy,zaawansowana,BACKEND,rule_engine
+762,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+763,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+764,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+765,grafika,2,zespolowy,zaawansowana,FRONTEND,rule_engine
+766,grafika,4,zespolowy,zaawansowana,FRONTEND,rule_engine
+767,programowanie,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+768,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+769,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+770,programowanie,3,indywidualny,podstawowa,FRONTEND,rule_engine
+771,programowanie,4,zespolowy,podstawowa,BACKEND,rule_engine
+772,grafika,4,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+773,sieci,3,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+774,sieci,3,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+775,sieci,5,zespolowy,zaawansowana,DEVOPS/SIECI,rule_engine
+776,sieci,2,indywidualny,zaawansowana,BACKEND,rule_engine
+777,analiza danych,5,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+778,grafika,2,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+779,programowanie,2,zespolowy,zaawansowana,BACKEND,rule_engine
+780,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+781,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
+782,sieci,2,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+783,analiza danych,4,zespolowy,zaawansowana,DATA SCIENCE,rule_engine
+784,programowanie,2,indywidualny,zaawansowana,BACKEND,rule_engine
+785,programowanie,4,indywidualny,zaawansowana,DATA SCIENCE,rule_engine
+786,grafika,4,indywidualny,zaawansowana,GRAFIKA/UX,rule_engine
+787,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+788,analiza danych,3,indywidualny,zaawansowana,BACKEND,rule_engine
+789,sieci,5,indywidualny,zaawansowana,BACKEND,rule_engine
+790,grafika,2,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+791,programowanie,2,indywidualny,podstawowa,FRONTEND,rule_engine
+792,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+793,grafika,3,zespolowy,zaawansowana,FRONTEND,rule_engine
+794,grafika,5,zespolowy,zaawansowana,FRONTEND,rule_engine
+795,grafika,5,zespolowy,podstawowa,GRAFIKA/UX,rule_engine
+796,sieci,4,indywidualny,podstawowa,DEVOPS/SIECI,rule_engine
+797,sieci,5,zespolowy,podstawowa,DEVOPS/SIECI,rule_engine
+798,analiza danych,5,zespolowy,podstawowa,DATA SCIENCE,rule_engine
+799,programowanie,3,indywidualny,zaawansowana,BACKEND,rule_engine
+800,analiza danych,5,indywidualny,podstawowa,DATA SCIENCE,rule_engine
